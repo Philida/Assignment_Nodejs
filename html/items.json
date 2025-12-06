@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1023,
+    "name": "Silver Pen",
+    "price": 3.49,
+    "size": "s"
+  },
+  {
+    "id": 5849,
+    "name": "Vintage Notebook",
+    "price": 7.99,
+    "size": "m"
+  },
+  {
+    "id": 2190,
+    "name": "Canvas Tote Bag",
+    "price": 14.50,
+    "size": "l"
+  },
+  {
+    "id": 7684,
+    "name": "Ceramic Cup",
+    "price": 5.75,
+    "size": "s"
+  },
+  {
+    "id": 4412,
+    "name": "Desk Lamp",
+    "price": 22.10,
+    "size": "m"
+  },
+  {
+    "id": 9035,
+    "name": "Bluetooth Speaker",
+    "price": 29.99,
+    "size": "l"
+  }
+]
